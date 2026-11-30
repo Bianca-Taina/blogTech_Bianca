@@ -10,7 +10,7 @@ header {
     background-color: #1e293b;
     color: white;
     text-align: center;
-    max-width: 800px;
+    /* max-width: 800px; */
     margin: 0 auto;
     padding: 16px;
 }
@@ -90,4 +90,19 @@ footer {
 .btn-tema-escuro {
     padding: 8px 12px;
     cursor: pointer;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.btn-topo {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    padding: 12px 16px;
+    background: #0f172a;
+    color: #f4f4f4;
+    text-decoration: none;
+    border-radius: 50%;
 }
