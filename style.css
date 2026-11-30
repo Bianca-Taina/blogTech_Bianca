@@ -21,7 +21,8 @@ main {
     margin: 20px auto;
     padding: 20px;
     background-color: white;
-    color: aquamarine;
+    color: rgb(8, 9, 14);
+    display: flex;
 }
 
 
